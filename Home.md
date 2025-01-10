@@ -39,7 +39,7 @@ For users adding the bot to their server:
 
 - Automatic team generation with role/VC assignment.
 - Elo tracking for competitive play.
-- Customizable game settings.
+- Customisable game settings.
 
 ---
 
