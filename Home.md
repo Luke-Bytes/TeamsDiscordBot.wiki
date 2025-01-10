@@ -215,6 +215,12 @@ The order of the classes discussed will roughly follow how game operation flows.
 - Maintains additional runtime attributes like the in-game name (IGN) and captain status, separate from persistent database storage.
 ---
 
+### Elo
+**Elo Calculation:**
+- Adjusts a player's Elo based on game results, applying bonuses or penalties for wins, losses, MVP status, and captaincy using configurable values from config.json.
+
+---
+
 ### GameEndCleanUp
 **Role and Voice Channel Cleanup:**
 - Removes team roles from members and moves players back to the team-picking voice channel, ensuring server state is reset.
