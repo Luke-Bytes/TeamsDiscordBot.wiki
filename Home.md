@@ -204,6 +204,17 @@ The order of the classes discussed will roughly follow how game operation flows.
 
 ---
 
+### PlayerInstance
+**Player Representation:**
+- Encapsulates player data, including statistics (ELO, wins, losses), account details (Discord and Minecraft accounts), and in-game metadata (IGN, captain status).
+
+**Database Integration:**
+- Provides methods to fetch or create player records using Discord snowflakes and generate test player instances with randomised data for simulations.
+
+**In-Memory Game Usage:**
+- Maintains additional runtime attributes like the in-game name (IGN) and captain status, separate from persistent database storage.
+---
+
 ### GameEndCleanUp
 **Role and Voice Channel Cleanup:**
 - Removes team roles from members and moves players back to the team-picking voice channel, ensuring server state is reset.
@@ -230,4 +241,13 @@ The order of the classes discussed will roughly follow how game operation flows.
 **Elo System Integration:**
 - Updates player ELO ratings and stores Elo history for each game.
 - Tracks performance and competitive ranking over time.
+---
+
+### Some quirks to note
+-Internally, "teamless" players are kept in UNDECIDED array
+-Player names are validated by Mojang's API, can adapt MojangAPI class to fit your user needs instead
+-Logs and backups are kept for 10-14 days in their respective folders
+-LatestIGN is used when presenting an account, it's updated everytime a player registers but actual internal checks done against UUID
+
+
 ---
