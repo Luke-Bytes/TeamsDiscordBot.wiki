@@ -219,6 +219,9 @@ The order of the classes discussed will roughly follow how game operation flows.
 **Elo Calculation:**
 - Adjusts a player's Elo based on game results, applying bonuses or penalties for wins, losses, MVP status, and captaincy using configurable values from config.json.
 
+**Elo manipulations:**
+- EloUtil class houses all methods related to elo that don't modify it like elo emojis and formatting.
+
 ---
 
 ### GameEndCleanUp
