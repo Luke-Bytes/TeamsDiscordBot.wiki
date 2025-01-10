@@ -29,9 +29,9 @@ Built to simplify managing and storing 2-team game data via Discord. Effortless 
 
 For users adding the bot to their server:
 
-- [Invite the bot](#) with the provided link.
-- **Prerequisites:** Discord account and necessary permissions.
-- Begin interacting with commands like `/register`.
+- Create a developer discord account
+- Invite the bot
+- Setup the bot's config
 
 ---
 
@@ -113,6 +113,41 @@ Developer Settings
 ## 🗂️ Database Integration
 
 **Data Stored:**
+
+---
+
+### `EloHistory`
+Tracks player Elo changes:
+- `id`, `playerId`, `createdAt`, `elo`, `gameId`.
+
+---
+
+### `Player`
+Represents players:
+- `id`, `elo`, `wins`, `losses`, `winStreak`, `loseStreak`.
+- `biggestWinStreak`, `biggestLosingStreak`.
+- `discordSnowflake`, `minecraftAccounts`, `primaryMinecraftAccount`.
+
+---
+
+### `Game`
+Stores game details:
+- `id`, `finished`, `startTime`, `endTime`, `settings`.
+- `winner`, `type`, `organiser`, `host`.
+
+---
+
+### `GameParticipation`
+Links players to games:
+- `id`, `ignUsed`, `team`, `playerId`, `gameId`.
+
+---
+
+### `PlayerPunishment`
+Records infractions (unused):
+- `id`, `playerId`, `reasons`, `strikeCount`.
+
+---
 
 ## 🖥️ Overview of How the Code Works Internally
 
